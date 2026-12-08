@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>Sasta Nia Ramadhani | Bisnis Digital</title>
+  <meta name="description" content="Portofolio Sasta Nia Ramadhani, mahasiswa Bisnis Digital Universitas Kuningan yang terbuka untuk freelance dan kolaborasi.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sasta Nia Ramadhani | Bisnis Digital">
+  <meta property="og:description" content="Mahasiswa Bisnis Digital, kreator konten, dan terbuka untuk kolaborasi.">
+  <meta property="og:image" content="assets/foto-profil.jpg">
+  <meta property="og:image:alt" content="Foto Sasta Nia Ramadhani">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f7f2;
+      --surface: #ffffff;
+      --ink: #17241f;
+      --muted: #64716b;
+      --line: #dce3da;
+      --green: #2f674f;
+      --green-dark: #214b39;
+      --lime: #d9e8a4;
+      --coral: #c76c55;
+      --serif: "DM Serif Display", Georgia, serif;
+      --sans: "DM Sans", "Segoe UI", sans-serif;
+      --content: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body {
+      margin: 0;
+      background-color: var(--paper);
+      background-image: radial-gradient(#9ba99b 0.55px, transparent 0.55px);
+      background-size: 15px 15px;
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; }
+    .skip-link {
+      position: absolute; top: 8px; left: 8px; z-index: 20;
+      padding: 10px 14px; transform: translateY(-150%);
+      background: var(--ink); color: white; border-radius: 3px;
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .wrap { width: min(var(--content), calc(100% - 40px)); margin-inline: auto; }
+
+    /* Navigasi */
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      border-bottom: 1px solid rgb(23 36 31 / 10%);
+      background: rgb(246 247 242 / 94%); backdrop-filter: blur(12px);
+    }
+    .nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .wordmark { text-decoration: none; font-weight: 700; letter-spacing: 0; }
+    .wordmark span { color: var(--green); }
+    .nav-links { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 30px); padding: 0; margin: 0; list-style: none; }
+    .nav-links a { color: var(--muted); font-size: 13px; font-weight: 600; text-decoration: none; }
+    .nav-links a:hover { color: var(--green-dark); }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; padding: clamp(60px, 9vw, 112px) 0 84px; }
+    .hero::after {
+      content: ""; position: absolute; width: 210px; height: 210px; right: 4%; top: 38px;
+      border: 1px solid rgb(47 103 79 / 18%); border-radius: 50%; pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) 300px; align-items: center; gap: clamp(36px, 8vw, 110px); }
+    .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--green); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 26px; height: 2px; background: var(--coral); }
+    h1 { max-width: 720px; margin: 15px 0 16px; font: 400 clamp(48px, 7.5vw, 90px)/.98 var(--serif); letter-spacing: 0; }
+    h1 span { color: var(--green); }
+    .hero-copy { max-width: 540px; margin: 0; color: var(--muted); font-size: clamp(16px, 2vw, 19px); }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 27px; }
+    .meta-chip { padding: 7px 12px; border: 1px solid var(--line); border-radius: 2px; background: rgb(255 255 255 / 62%); color: var(--ink); font-size: 12px; font-weight: 600; }
+    .meta-chip.status { border-color: #b7cf9f; background: #eaf1dd; color: var(--green-dark); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .button { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 10px; padding: 10px 17px; border: 1px solid var(--green); border-radius: 2px; background: var(--green); color: white; font-size: 13px; font-weight: 700; text-decoration: none; transition: background .2s, color .2s, transform .2s; }
+    .button:hover { transform: translateY(-2px); background: var(--green-dark); }
+    .button.secondary { background: transparent; color: var(--green-dark); }
+    .button.secondary:hover { background: #e8eee4; }
+    .portrait-wrap { position: relative; justify-self: center; width: min(100%, 286px); }
+    .portrait-wrap::before { content: ""; position: absolute; z-index: -1; inset: 14px -14px -14px 14px; border: 1px solid var(--green); border-radius: 50%; }
+    .portrait { display: block; width: 100%; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: 50% 39%; background: #dce5d7; }
+    .portrait[hidden] { display: none; }
+    .portrait-fallback { display: none; width: 100%; aspect-ratio: 1; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 50%; background: var(--lime); color: var(--green-dark); font: 400 72px/1 var(--serif); }
+    .portrait-fallback.is-visible { display: flex; }
+    .portrait-note { position: absolute; right: -24px; bottom: 18px; padding: 8px 12px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 11px; }
+
+    /* Konten */
+    main { background: var(--surface); }
+    .section { padding: 76px 0; border-top: 1px solid var(--line); }
+    .section-heading { display: grid; grid-template-columns: 170px 1fr; gap: 28px; margin-bottom: 34px; }
+    .section-index { padding-top: 9px; color: var(--coral); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h2 { margin: 0; font: 400 clamp(33px, 4vw, 48px)/1.08 var(--serif); letter-spacing: 0; }
+    .section-intro { max-width: 680px; margin: 13px 0 0; color: var(--muted); }
+    .about-grid { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 28px; }
+    .about-mark { align-self: start; padding: 18px; border-left: 3px solid var(--coral); background: #f3f5ef; color: var(--green-dark); font: 400 19px/1.35 var(--serif); }
+    .about-copy { max-width: 740px; margin: 0; color: #435149; font-size: 17px; }
+    .detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .detail-block { padding: 20px 0; border-top: 2px solid var(--green); }
+    .detail-block h3 { margin: 0 0 14px; font-size: 14px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { padding: 6px 10px; border: 1px solid var(--line); border-radius: 2px; color: #425148; font-size: 12px; }
+    .tag.emphasis { border-color: #b7cf9f; background: #edf2e5; color: var(--green-dark); }
+    .education { display: grid; grid-template-columns: 170px 1fr; gap: 28px; }
+    .education-date { color: var(--green); font-size: 13px; font-weight: 700; }
+    .education-content { padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+    .education-content h3 { margin: 0; font-size: 18px; }
+    .education-content p { margin: 4px 0 12px; color: var(--muted); }
+    .gpa { display: inline-block; padding: 5px 9px; background: #edf2e5; color: var(--green-dark); font-size: 12px; font-weight: 700; }
+    .experience-item { display: grid; grid-template-columns: 170px 1fr; gap: 28px; }
+    .experience-date { color: var(--green); font-size: 13px; font-weight: 700; }
+    .experience-item h3 { margin: 0; font-size: 18px; }
+    .experience-item p { margin: 5px 0 0; color: var(--muted); }
+
+    /* Kontak & footer */
+    .contact { padding: 68px 0 76px; background: var(--green-dark); color: white; }
+    .contact-inner { display: flex; align-items: end; justify-content: space-between; gap: 32px; }
+    .contact .eyebrow { color: var(--lime); }
+    .contact h2 { max-width: 560px; margin-top: 13px; }
+    .contact p { max-width: 520px; margin: 14px 0 0; color: #d3dfd6; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .contact .button { border-color: var(--lime); background: var(--lime); color: var(--green-dark); }
+    .contact .button:hover { background: #e7f2bf; }
+    .contact .button.secondary { border-color: rgb(255 255 255 / 45%); background: transparent; color: white; }
+    .contact .button.secondary:hover { background: rgb(255 255 255 / 10%); }
+    footer { padding: 19px 0; background: #183729; color: #d3dfd6; font-size: 12px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 16px; }
+    .footer-inner a { text-decoration-color: #9eb8a2; text-underline-offset: 3px; }
+    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .55s ease, transform .55s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+    @media (min-width: 1280px) {
+      .hero { padding-top: 112px; }
+      .portrait-wrap { width: 300px; }
+    }
+    @media (max-width: 767px) {
+      .wrap { width: min(var(--content), calc(100% - 36px)); }
+      .nav { min-height: 62px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 1px; padding-block: 9px; }
+      .nav-links { max-width: 100%; gap: 17px; overflow-x: auto; scrollbar-width: none; }
+      .nav-links::-webkit-scrollbar { display: none; }
+      .nav-links a { white-space: nowrap; font-size: 11px; }
+      .hero { padding: 48px 0 58px; }
+      .hero::after { width: 125px; height: 125px; right: -35px; top: 20px; }
+      .hero-inner { grid-template-columns: 1fr; gap: 36px; }
+      .hero-copy { max-width: 480px; }
+      .portrait-wrap { grid-row: 1; width: min(56vw, 220px); margin-right: 20px; }
+      .portrait-note { right: -23px; bottom: 13px; }
+      .hero-content { grid-row: 2; }
+      .section { padding: 55px 0; }
+      .section-heading, .about-grid, .education, .experience-item { grid-template-columns: 1fr; gap: 10px; }
+      .section-heading { margin-bottom: 25px; }
+      .section-index { padding: 0; }
+      .about-mark { max-width: 240px; margin-bottom: 7px; }
+      .detail-grid { grid-template-columns: 1fr; gap: 4px; }
+      .education-content { padding-bottom: 20px; }
+      .contact-inner { align-items: flex-start; flex-direction: column; }
+      .footer-inner { flex-direction: column; gap: 4px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Navigasi utama">
+      <a class="wordmark" href="#beranda">Sasta Nia<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#pendidikan">Pendidikan</a></li>
+        <li><a href="#pengalaman">Pengalaman</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="beranda" aria-labelledby="hero-title">
+    <div class="hero-inner wrap">
+      <div class="hero-content">
+        <div class="eyebrow">Halo, saya Mia</div>
+        <h1 id="hero-title">Sasta Nia<br><span>Ramadhani</span></h1>
+        <p class="hero-copy">Mahasiswa Bisnis Digital yang tertarik pada dunia konten dan terbuka untuk freelance maupun kolaborasi.</p>
+        <div class="hero-meta" aria-label="Informasi singkat">
+          <span class="meta-chip">Bisnis Digital · UNIKU</span>
+          <span class="meta-chip">Angkatan 2025</span>
+          <span class="meta-chip status">Terbuka untuk freelance</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="#kontak">Mari terhubung <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#tentang">Kenali saya</a>
+        </div>
+      </div>
+      <div class="portrait-wrap" aria-label="Foto profil">
+        <img class="portrait" src="assets/foto-profil.jpg" alt="Foto Sasta Nia Ramadhani" onerror="this.hidden=true; this.nextElementSibling.classList.add('is-visible')">
+        <div class="portrait-fallback" aria-hidden="true">SN</div>
+        <span class="portrait-note">senang berkenalan!</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="konten">
+    <section class="section" id="tentang" aria-labelledby="tentang-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="section-index">01 / Tentang</div>
+          <div><h2 id="tentang-title">Ruang untuk ide<br>dan cerita baru.</h2></div>
+        </div>
+        <div class="about-grid reveal">
+          <div class="about-mark">Belajar, memimpin, lalu terus bergerak.</div>
+          <p class="about-copy">Halo, saya Sasta Nia Ramadhani, mahasiswa Bisnis Digital. Saya pernah menjadi ketua PMR dan paling menikmati lingkungan kerja yang kolaboratif. Di luar kegiatan, saya suka travelling. Saya terbuka untuk berbincang tentang bisnis digital, berkenalan, dan berkolaborasi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="keahlian" aria-labelledby="keahlian-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="section-index">02 / Keahlian</div>
+          <div><h2 id="keahlian-title">Hal yang saya bawa.</h2><p class="section-intro">Kumpulan kemampuan dan bahasa yang saya gunakan untuk belajar, berkarya, dan berkolaborasi.</p></div>
+        </div>
+        <div class="detail-grid reveal">
+          <div class="detail-block">
+            <h3>Hard skill</h3>
+            <div class="tags"><span class="tag emphasis">Konten kreator · Mahir</span></div>
+          </div>
+          <div class="detail-block">
+            <h3>Soft skill</h3>
+            <div class="tags"><span class="tag">Public speaking</span></div>
+          </div>
+          <div class="detail-block">
+            <h3>Perangkat</h3>
+            <div class="tags"><span class="tag">Ponsel</span><span class="tag">Komputer</span><span class="tag">Laptop</span><span class="tag">iPad</span></div>
+          </div>
+          <div class="detail-block">
+            <h3>Bahasa <span style="font-weight:400;color:var(--muted)">(level belum dicantumkan)</span></h3>
+            <div class="tags"><span class="tag">Inggris</span><span class="tag">Korea</span><span class="tag">Jepang</span><span class="tag">Mandarin</span><span class="tag">Italia</span><span class="tag">Spanyol</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pendidikan" aria-labelledby="pendidikan-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="section-index">03 / Pendidikan</div>
+          <div><h2 id="pendidikan-title">Sedang bertumbuh.</h2></div>
+        </div>
+        <div class="education reveal">
+          <div class="education-date">2025 — 2029</div>
+          <div class="education-content">
+            <h3>Universitas Kuningan</h3>
+            <p>Program Studi Bisnis Digital</p>
+            <span class="gpa">IPK 3,90</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pengalaman" aria-labelledby="pengalaman-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="section-index">04 / Pengalaman</div>
+          <div><h2 id="pengalaman-title">Belajar lewat peran.</h2></div>
+        </div>
+        <div class="experience-item reveal">
+          <div class="experience-date">2024 — 2025</div>
+          <div><h3>Ketua OMR</h3><p>Pengalaman kepemimpinan organisasi.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact" id="kontak" aria-labelledby="kontak-title">
+    <div class="contact-inner wrap">
+      <div>
+        <div class="eyebrow">05 / Kontak</div>
+        <h2 id="kontak-title">Ada ide yang ingin dibicarakan?</h2>
+        <p>Saya senang terhubung untuk obrolan seputar bisnis digital, peluang freelance, atau kolaborasi.</p>
+        <div class="contact-links">
+          <a class="button" href="mailto:sastaniaramadhani1@gmail.com">Kirim email <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://wa.me/6285601930642" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://www.instagram.com/miaramdhni_/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://github.com/SastaNia23" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner wrap">
+      <span>© <span id="year"></span> Sasta Nia Ramadhani</span>
+      <a href="#beranda">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    // Tahun footer mengikuti tahun perangkat.
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Tampilkan elemen saat masuk viewport, kecuali jika pengguna mengurangi gerakan.
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealItems.forEach((item) => revealObserver.observe(item));
+    } else {
+      revealItems.forEach((item) => item.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
